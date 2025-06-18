@@ -55,6 +55,8 @@ Submit your job to the job scheduler using \
 
 You can view the status of your running job using `bjobs`.
 
+For more details on job submission, see [Job Submission](Job-Submission).
+
 <h2>Modules</h2>
 
 CAIR uses modules to handle different versions of multiple packages. Loading a new package or changing its version is simple.
